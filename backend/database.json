@@ -1,0 +1,59 @@
+{
+  "consultations": [],
+  "reports": [
+    {
+      "id": "fe2738bb-41d1-419a-8450-437003ca0ddf",
+      "created_at": "2026-01-30T15:44:33.006064",
+      "patient_id": "SENT-1024",
+      "patient_name": "James Anderson",
+      "doctor_name": "Dr. Sarah Smith",
+      "summary": "Type 2 diabetes mellitus without complications",
+      "soap_note": "SOAP NOTE\n\nS (Subjective):\n  Patient presents with symptoms as discussed during consultation. (Duration: 3 month)\n\nO (Objective):\n  Blood pressure measured; Heart rate assessed; Physical examination performed.\n\nA (Assessment):\n  Patient presenting with concerning symptoms. Further diagnostic workup indicated.\n\nP (Plan):\n  \u2022 Re-evaluation in 3 days\n\n---\nNote: This is an AI-generated draft. Doctor must review and confirm before finalizing.",
+      "prescription": [
+        {
+          "name": "Amoxicillin",
+          "dose": "500mg",
+          "freq": "Twice daily",
+          "duration": "5 days"
+        }
+      ],
+      "lab_tests": [
+        "Chest X-Ray",
+        "CBC"
+      ],
+      "follow_up": "2024-02-05",
+      "status": "Finalized",
+      "pdf_url": "http://localhost:8000/reports/fe2738bb-41d1-419a-8450-437003ca0ddf.pdf"
+    },
+    {
+      "id": "e9b649d5-dd1e-4057-b9fe-5151adbc0887",
+      "created_at": "2026-01-30T16:00:38.712179",
+      "patient_id": "SENT-1024",
+      "patient_name": "James Anderson",
+      "doctor_name": "Dr. Sarah Smith",
+      "summary": "Chest pain, unspecified",
+      "soap_note": "S (Subjective):\n  Patient reports: Shortness Of Breath, Chest Tightness, Chest Pain, Fatigue\n\nO (Objective):\n  Blood pressure measured; Physical examination performed.\n\nA (Assessment):\n  History/Signs of hypertension noted. History/Signs of chest pain noted. Patient indicates non-compliance with current medication regimen. Respiratory distress observed.\n\nP (Plan):\n  \u2022 Continue monitoring symptoms\n  \u2022 Return if symptoms worsen",
+      "prescription": [
+        {
+          "name": "Amlodipine",
+          "dose": "5mg",
+          "freq": "Once daily",
+          "duration": "30 days"
+        },
+        {
+          "name": "Lisinopril",
+          "dose": "10mg",
+          "freq": "Once daily",
+          "duration": "30 days"
+        }
+      ],
+      "lab_tests": [
+        "Chest X-Ray",
+        "CBC"
+      ],
+      "follow_up": "2024-02-05",
+      "status": "Finalized",
+      "pdf_url": "http://localhost:8000/reports/e9b649d5-dd1e-4057-b9fe-5151adbc0887.pdf"
+    }
+  ]
+}

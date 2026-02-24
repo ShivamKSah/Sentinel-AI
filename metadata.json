@@ -1,0 +1,7 @@
+{
+  "name": "Sentinel Health AI",
+  "description": "A hyper-realistic, modern, and futuristic healthcare AI platform for early risk detection and clinical automation.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
